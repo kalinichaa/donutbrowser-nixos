@@ -9,14 +9,14 @@
 
 let
   pname = "donutbrowser";
-  version = "0.37.1";
+  version = "0.37.2";
 
   # Updated automatically by scripts/update-version.sh
-  assetName = "Donut_0.37.1_amd64.AppImage";
+  assetName = "Donut_0.37.2_amd64.AppImage";
 
   src = fetchurl {
     url = "https://github.com/zhom/donutbrowser/releases/download/v${version}/${assetName}";
-    hash = "sha256-UXP3ZcE876733rUYmZLngNHU9Ep3g0oLO+Q7xT2Ig78=";
+    hash = "sha256-ln8du2wjXovNat4UqbqnKJfasVXkZf5oRfTjQ+uw8CQ=";
   };
 
   appimageContents = appimageTools.extractType2 {
